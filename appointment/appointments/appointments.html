@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản lý lịch khám</title>
+    <link rel="stylesheet" href="./appointments.css">
+     <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- ================= SIDEBAR ================= -->
+        <aside class="sidebar">
+
+            <div class="logo">
+
+                <div class="logo-icon">
+                    <i class="fa-solid fa-plus"></i>
+                </div>
+
+                <div>
+                    <h2>HOSPITAL</h2>
+                    <p>MANAGEMENT SYSTEM</p>
+                </div>
+
+            </div>
+            <ul class="menu">
+
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-house"></i>
+                        Dashboard
+                    </a>
+                </li>
+
+                <li>
+                    <a href="../../departments/index.html">
+                        <i class="fa-solid fa-building"></i>
+                        Quản lý khoa
+                    </a>
+                </li>
+
+                <li>
+                    <a href="../../doctor/doctor/doctor.html">
+                        <i class="fa-solid fa-user-doctor"></i>
+                        Quản lý bác sĩ
+                    </a>
+                </li>
+
+                <li >
+                    <a href="../../patient/patitents/patients.html">
+                        <i class="fa-solid fa-users"></i>
+                        Quản lý bệnh nhân
+                    </a>
+                </li>
+
+                <li>
+                    <a href="../../room/rooms/rooms.html">
+                        <i class="fa-solid fa-hospital"></i>
+                        Quản lý phòng khám
+                    </a>
+                </li>
+
+                <li  class="active">
+                    <a href="../../appointment/appointments/appointments.html">
+                        <i class="fa-solid fa-calendar-days"></i>
+                        Quản lý lịch khám
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-capsules"></i>
+                        Quản lý thuốc
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-file-invoice"></i>
+                        Quản lý hóa đơn
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-chart-column"></i>
+                        Thống kê
+                    </a>
+                </li>
+
+            </ul>
+
+
+            <div class="logout">
+
+                <a href="#">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                    Đăng xuất
+                </a>
+
+            </div>
+
+        </aside>
+
+
+    <!-- MAIN -->
+    <main class="main">
+
+        <!-- HEADER -->
+        <header class="header">
+
+            <div class="header-left">
+                <button class="hamburger">☰</button>
+                <h1>Quản lý lịch khám</h1>
+            </div>
+
+            <div class="header-right">
+
+                <div class="notification">
+                    ♧
+                    <span>3</span>
+                </div>
+
+                <div class="avatar">
+                    ●
+                </div>
+
+                <strong>Admin</strong>
+
+                <span class="dropdown">⌄</span>
+
+            </div>
+
+        </header>
+
+
+        <!-- CONTENT -->
+        <section class="content">
+
+            <!-- BREADCRUMB -->
+            <div class="breadcrumb">
+                <span>Trang chủ</span>
+                <b>›</b>
+                <span>Quản lý lịch khám</span>
+                <b>›</b>
+                <strong>Danh sách lịch khám</strong>
+            </div>
+
+
+            <!-- TITLE -->
+            <div class="page-title">
+
+                <h2>Danh sách lịch khám</h2>
+
+                <button class="add-btn">
+                    <span>＋</span>
+                    Thêm lịch khám
+                </button>
+
+            </div>
+
+
+            <!-- FILTER -->
+            <div class="filter-box">
+
+                <div class="search-input">
+                    <input
+                        type="text"
+                        placeholder="Tìm kiếm theo tên bệnh nhân, bác sĩ..."
+                    >
+                    <span>⌕</span>
+                </div>
+
+                <div class="filter-group">
+                    <label>Ngày khám</label>
+                    <div class="input-box">
+                        <span>dd/mm/yyyy</span>
+                        <span>▣</span>
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <label>Bác sĩ</label>
+                    <div class="select-box">
+                        <span>Tất cả bác sĩ</span>
+                        <span>⌄</span>
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <label>Trạng thái</label>
+                    <div class="select-box">
+                        <span>Tất cả trạng thái</span>
+                        <span>⌄</span>
+                    </div>
+                </div>
+
+                <button class="search-btn">
+                    ⌕ &nbsp; Tìm kiếm
+                </button>
+
+                <button class="refresh-btn">
+                    ⟳ &nbsp; Làm mới
+                </button>
+
+            </div>
+
+
+            <!-- TABLE -->
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                    <tr>
+                        <th>STT</th>
+                        <th>Mã lịch khám</th>
+                        <th>Bệnh nhân</th>
+                        <th>Bác sĩ</th>
+                        <th>Phòng khám</th>
+                        <th>Ngày khám</th>
+                        <th>Giờ khám</th>
+                        <th>Lý do khám</th>
+                        <th>Trạng thái</th>
+                        <th>Thao tác</th>
+                    </tr>
+                    </thead>
+
+                    <tbody class="appointment-all"></tbody>
+
+                </table>
+
+
+                <!-- TABLE FOOTER -->
+                <div class="table-footer">
+
+                    <div>
+                        Hiển thị 1 - 7 của 25 lịch khám
+                    </div>
+
+                    <div class="pagination">
+
+                        <button>‹</button>
+
+                        <button class="page-active">1</button>
+
+                        <button>2</button>
+
+                        <button>3</button>
+
+                        <button>4</button>
+
+                        <button>›</button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/axios/1.18.1/axios.min.js"
+        integrity="sha512-k0fcrB0wH2Vz5vizFLsfyul8yjbsMj+Wvrgjc1bRjNq6Vx2GzwFfWbr15F6B926dq8FXHTxjEr6F6hfI1sXsRg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="./appointments.js"></script>
+</body>
+</html>

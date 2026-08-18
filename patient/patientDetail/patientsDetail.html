@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Chi tiết bệnh nhân</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./patientsDetail.css">
+</head>
+
+<body>
+
+    <div class="layout">
+
+        <!-- ================= SIDEBAR ================= -->
+        <aside class="sidebar">
+
+            <div class="logo">
+
+                <div class="logo-icon">
+                    <i class="fa-solid fa-plus"></i>
+                </div>
+
+                <div>
+                    <h2>HOSPITAL</h2>
+                    <p>MANAGEMENT SYSTEM</p>
+                </div>
+
+            </div>
+            <ul class="menu">
+
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-house"></i>
+                        Dashboard
+                    </a>
+                </li>
+
+                <li>
+                    <a href="../../departments/index.html">
+                        <i class="fa-solid fa-building"></i>
+                        Quản lý khoa
+                    </a>
+                </li>
+
+                <li>
+                    <a href="../../doctor/doctor/doctor.html">
+                        <i class="fa-solid fa-user-doctor"></i>
+                        Quản lý bác sĩ
+                    </a>
+                </li>
+
+                <li class="active">
+                    <a href="../../patient/patients/patients.html">
+                        <i class="fa-solid fa-users"></i>
+                        Quản lý bệnh nhân
+                    </a>
+                </li>
+
+                <li>
+                    <a href="../../room/rooms/rooms.html">
+                        <i class="fa-solid fa-hospital"></i>
+                        Quản lý phòng khám
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-calendar-days"></i>
+                        Quản lý lịch khám
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-capsules"></i>
+                        Quản lý thuốc
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-file-invoice"></i>
+                        Quản lý hóa đơn
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-chart-column"></i>
+                        Thống kê
+                    </a>
+                </li>
+
+            </ul>
+
+
+            <div class="logout">
+
+                <a href="#">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                    Đăng xuất
+                </a>
+
+            </div>
+
+        </aside>
+
+
+        <!-- ================= MAIN ================= -->
+
+        <main class="main">
+
+            <!-- ================= HEADER ================= -->
+
+            <header class="header">
+
+                <div class="header-left">
+
+                    <button class="sidebar-toggle">
+                        ☰
+                    </button>
+
+                    <h2>Quản lý bệnh nhân</h2>
+
+                </div>
+
+
+                <div class="header-right">
+
+                    <div class="notification">
+                        🔔
+                        <span>3</span>
+                    </div>
+
+                    <div class="user">
+
+                        <div class="avatar">
+                            👤
+                        </div>
+
+                        <span>Admin</span>
+
+                        <span>⌄</span>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+
+            <!-- ================= CONTENT ================= -->
+
+            <section class="content">
+
+
+                <!-- ================= BREADCRUMB ================= -->
+
+                <div class="breadcrumb">
+
+                    <span>Trang chủ</span>
+
+                    <span>›</span>
+
+                    <span>Quản lý bệnh nhân</span>
+
+                    <span>›</span>
+
+                    <a href="../patients/patients.html" style="text-decoration: none;"><span>Danh sách bệnh
+                            nhân</span></a>
+
+                    <span>›</span>
+
+                    <strong>Chi tiết bệnh nhân</strong>
+
+                </div>
+
+
+                <!-- ================= PAGE HEADER ================= -->
+
+                <div class="page-header">
+
+                    <h1>Chi tiết bệnh nhân</h1>
+
+                    <a href="../patients/patients.html">
+
+                        <button class="back-button">
+                            ← Quay lại danh sách
+                        </button>
+
+                    </a>
+
+                </div>
+
+
+                <!-- ================= PATIENT DETAIL ================= -->
+
+                <div class="detail-grid">
+
+
+                    <!-- ================= THÔNG TIN BỆNH NHÂN ================= -->
+
+                    <div class="card patient-card">
+
+                        <div class="card-title">
+
+                            <h2>
+                                Thông tin bệnh nhân
+                            </h2>
+
+                        </div>
+
+
+                        <div class="patient-info">
+
+
+                            <!-- Mã bệnh nhân -->
+
+                            <div class="info-row">
+
+                                <span class="label">
+                                    Mã bệnh nhân
+                                </span>
+
+                                <span class="value patientID">
+                                    ---
+                                </span>
+
+                            </div>
+
+
+                            <!-- Họ và tên -->
+
+                            <div class="info-row">
+
+                                <span class="label">
+                                    Họ và tên
+                                </span>
+
+                                <span class="value fullName">
+                                    ---
+                                </span>
+
+                            </div>
+
+
+                            <!-- Ngày sinh -->
+
+                            <div class="info-row">
+
+                                <span class="label">
+                                    Ngày sinh
+                                </span>
+
+                                <span class="value dateOfBirth">
+                                    ---
+                                </span>
+
+                            </div>
+
+
+                            <!-- Giới tính -->
+
+                            <div class="info-row">
+
+                                <span class="label">
+                                    Giới tính
+                                </span>
+
+                                <span class="value gender">
+                                    ---
+                                </span>
+
+                            </div>
+
+
+                            <!-- Số điện thoại -->
+
+                            <div class="info-row">
+
+                                <span class="label">
+                                    Số điện thoại
+                                </span>
+
+                                <span class="value phone">
+                                    ---
+                                </span>
+
+                            </div>
+
+
+                            <!-- Email -->
+
+                            <div class="info-row">
+
+                                <span class="label">
+                                    Email
+                                </span>
+
+                                <span class="value email">
+                                    ---
+                                </span>
+
+                            </div>
+
+
+                            <!-- Địa chỉ -->
+
+                            <div class="info-row">
+
+                                <span class="label">
+                                    Địa chỉ
+                                </span>
+
+                                <span class="value address">
+                                    ---
+                                </span>
+
+                            </div>
+
+
+                            <!-- Ngày đăng ký -->
+
+                            <div class="info-row">
+
+                                <span class="label">
+                                    Ngày đăng ký
+                                </span>
+
+                                <span class="value createdAt">
+                                    ---
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- ================= BUTTONS ================= -->
+
+                        <div class="patient-actions">
+
+                            <button class="btn btn-edit" onclick="editPatient()">
+
+                                ✎ Cập nhật
+
+                            </button>
+
+
+                            <button class="btn btn-delete" onclick="deletePatient()">
+
+                                🗑 Xóa bệnh nhân
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- ================= LỊCH KHÁM ================= -->
+
+                    <div class="card appointment-card">
+
+
+                        <div class="card-title appointment-title">
+
+                            <h2>
+                                Lịch khám của bệnh nhân
+                            </h2>
+
+
+                            <!-- JS sẽ cập nhật số lượng -->
+
+                            <span class="appointmentNumber">
+                                Tổng lịch khám
+                            </span>
+
+                        </div>
+
+
+                        <div class="table-container">
+
+                            <table>
+
+                                <thead>
+
+                                    <tr>
+
+                                        <th>STT</th>
+
+                                        <th>Ngày khám</th>
+
+                                        <th>Giờ khám</th>
+
+                                        <th>Bác sĩ</th>
+
+                                        <th>Phòng khám</th>
+
+                                        <th>Lý do khám</th>
+
+                                        <th>Kết quả chẩn đoán</th>
+
+                                        <th>Trạng thái</th>
+
+                                    </tr>
+
+                                </thead>
+
+                                <tbody class="appointments">
+
+                                </tbody>
+
+                            </table>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+    <!-- ================= AXIOS ================= -->
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="./patientsDetail.js"></script>
+
+</body>
+
+</html>
