@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản lý thuốc</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="./createMedicine.css">
+</head>
+
+<body>
+
+    <div class="layout">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-plus"></i>
+                </div>
+
+                <div>
+                    <div class="logo-title">HOSPITAL</div>
+                    <div class="logo-subtitle">MANAGEMENT SYSTEM</div>
+                </div>
+            </div>
+
+            <nav class="menu">
+
+                <a href="#" class="menu-item">
+                    <i class="fa-solid fa-house"></i>
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="#" class="menu-item">
+                    <i class="fa-solid fa-building"></i>
+                    <span>Quản lý khoa</span>
+                </a>
+
+                <a href="#" class="menu-item sub-menu">
+                    <i class="fa-solid fa-user-doctor"></i>
+                    <span>Quản lý bác sĩ</span>
+                </a>
+
+                <a href="#" class="menu-item">
+                    <i class="fa-solid fa-users"></i>
+                    <span>Quản lý bệnh nhân</span>
+                </a>
+
+                <a href="#" class="menu-item">
+                    <i class="fa-solid fa-house-medical"></i>
+                    <span>Quản lý phòng khám</span>
+                </a>
+
+                <a href="#" class="menu-item">
+                    <i class="fa-solid fa-calendar-check"></i>
+                    <span>Quản lý lịch khám</span>
+                </a>
+
+                <a href="#" class="menu-item active">
+                    <i class="fa-solid fa-pills"></i>
+                    <span>Quản lý thuốc</span>
+                </a>
+
+                <a href="#" class="menu-item">
+                    <i class="fa-solid fa-file-invoice"></i>
+                    <span>Quản lý hóa đơn</span>
+                </a>
+
+                <a href="#" class="menu-item">
+                    <i class="fa-solid fa-chart-column"></i>
+                    <span>Thống kê</span>
+                </a>
+
+            </nav>
+
+            <div class="logout">
+                <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                <span>Đăng xuất</span>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN -->
+        <main class="main">
+
+            <!-- HEADER -->
+            <header class="header">
+
+                <div class="header-left">
+                    <button class="menu-button">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+
+                    <h1>Quản lý thuốc</h1>
+                </div>
+
+                <div class="header-right">
+
+                    <div class="notification">
+                        <i class="fa-regular fa-bell"></i>
+                        <span>3</span>
+                    </div>
+
+                    <div class="admin">
+                        <div class="avatar">
+                            A
+                        </div>
+
+                        <strong>Admin</strong>
+
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+
+                </div>
+
+            </header>
+
+
+            <!-- CONTENT -->
+            <section class="content">
+
+                <h2>Thêm mới thuốc</h2>
+
+                <div class="form-card">
+
+                    <!-- BACK BUTTON -->
+                    <div class="form-top">
+                        <button class="back-button">
+                            <i class="fa-solid fa-arrow-left"></i>
+                            Quay lại danh sách
+                        </button>
+                    </div>
+
+
+                    <!-- FORM -->
+                    <form>
+
+                        <div class="form-grid">
+
+                            <!-- Tên thuốc -->
+                            <div class="form-group">
+                                <label>
+                                    Tên thuốc <span>*</span>
+                                </label>
+
+                                <input type="text" class="medicine_name" placeholder="Nhập tên thuốc">
+                            </div>
+
+
+                            <!-- Đơn vị -->
+                            <div class="form-group">
+                                <label>
+                                    Đơn vị <span>*</span>
+                                </label>
+
+                                <select class="unit">
+                                    <option value="">Chọn đơn vị</option>
+                                    <option value="Viên">Viên</option>
+                                    <option value="Hộp">Hộp</option>
+                                    <option value="Chai">Chai</option>
+                                    <option value="Lọ">Lọ</option>
+                                    <option value="Tuýp">Tuýp</option>
+                                </select>
+                            </div>
+
+
+                            <!-- Giá -->
+                            <div class="form-group">
+                                <label>
+                                    Giá <span>*</span>
+                                </label>
+
+                                <div class="price-input">
+                                    <input type="number" class="price" placeholder="Nhập giá thuốc">
+
+                                    <span>VNĐ</span>
+                                </div>
+                            </div>
+
+
+                            <!-- Tồn kho -->
+                            <div class="form-group">
+                                <label>
+                                    Tồn kho <span>*</span>
+                                </label>
+
+                                <input type="number" class="stock" placeholder="Nhập số lượng tồn kho">
+                            </div>
+
+
+                            <!-- Mô tả -->
+                            <div class="form-group ">
+                                <label>Mô tả</label>
+
+                                <textarea class="description" placeholder="Nhập mô tả về thuốc"></textarea>
+                            </div>
+
+                        </div>
+
+
+                        <!-- ACTION -->
+                        <div class="form-actions">
+
+                            <button type="button" class="cancel">
+                                Hủy bỏ
+                            </button>
+
+                            <button onclick="createMedicine()" type="button" class="save">
+                                <i class="fa-regular fa-floppy-disk"></i>
+                                Lưu thuốc
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+            </section>
+
+        </main>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/axios/1.18.1/axios.min.js"
+        integrity="sha512-k0fcrB0wH2Vz5vizFLsfyul8yjbsMj+Wvrgjc1bRjNq6Vx2GzwFfWbr15F6B926dq8FXHTxjEr6F6hfI1sXsRg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="./createMedicine.js"></script>
+</body>
+
+</html>
